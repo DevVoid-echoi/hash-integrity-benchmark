@@ -1,0 +1,169 @@
+file,scenario,case,method,detected,bits_changed,pct_bits
+random_1MB.bin,1. Lật 1 bit,đầu,crc32_zlib,True,19,59.38
+random_1MB.bin,1. Lật 1 bit,đầu,md5,True,67,52.34
+random_1MB.bin,1. Lật 1 bit,đầu,sha256,True,137,53.52
+random_1MB.bin,1. Lật 1 bit,giữa,crc32_zlib,True,19,59.38
+random_1MB.bin,1. Lật 1 bit,giữa,md5,True,64,50.0
+random_1MB.bin,1. Lật 1 bit,giữa,sha256,True,141,55.08
+random_1MB.bin,1. Lật 1 bit,cuối,crc32_zlib,True,14,43.75
+random_1MB.bin,1. Lật 1 bit,cuối,md5,True,68,53.12
+random_1MB.bin,1. Lật 1 bit,cuối,sha256,True,120,46.88
+random_1MB.bin,2. Sửa 1 byte,đầu,crc32_zlib,True,21,65.62
+random_1MB.bin,2. Sửa 1 byte,đầu,md5,True,64,50.0
+random_1MB.bin,2. Sửa 1 byte,đầu,sha256,True,139,54.3
+random_1MB.bin,2. Sửa 1 byte,giữa,crc32_zlib,True,17,53.12
+random_1MB.bin,2. Sửa 1 byte,giữa,md5,True,62,48.44
+random_1MB.bin,2. Sửa 1 byte,giữa,sha256,True,126,49.22
+random_1MB.bin,2. Sửa 1 byte,cuối,crc32_zlib,True,16,50.0
+random_1MB.bin,2. Sửa 1 byte,cuối,md5,True,58,45.31
+random_1MB.bin,2. Sửa 1 byte,cuối,sha256,True,122,47.66
+random_1MB.bin,3. Lỗi chùm,4 byte,crc32_zlib,True,10,31.25
+random_1MB.bin,3. Lỗi chùm,4 byte,md5,True,61,47.66
+random_1MB.bin,3. Lỗi chùm,4 byte,sha256,True,119,46.48
+random_1MB.bin,3. Lỗi chùm,32 byte,crc32_zlib,True,13,40.62
+random_1MB.bin,3. Lỗi chùm,32 byte,md5,True,71,55.47
+random_1MB.bin,3. Lỗi chùm,32 byte,sha256,True,148,57.81
+random_1MB.bin,3. Lỗi chùm,1024 byte,crc32_zlib,True,11,34.38
+random_1MB.bin,3. Lỗi chùm,1024 byte,md5,True,59,46.09
+random_1MB.bin,3. Lỗi chùm,1024 byte,sha256,True,133,51.95
+random_1MB.bin,4. Rải rác,10 vị trí,crc32_zlib,True,15,46.88
+random_1MB.bin,4. Rải rác,10 vị trí,md5,True,58,45.31
+random_1MB.bin,4. Rải rác,10 vị trí,sha256,True,134,52.34
+random_1MB.bin,4. Rải rác,100 vị trí,crc32_zlib,True,20,62.5
+random_1MB.bin,4. Rải rác,100 vị trí,md5,True,48,37.5
+random_1MB.bin,4. Rải rác,100 vị trí,sha256,True,129,50.39
+random_1MB.bin,4. Rải rác,1000 vị trí,crc32_zlib,True,15,46.88
+random_1MB.bin,4. Rải rác,1000 vị trí,md5,True,60,46.88
+random_1MB.bin,4. Rải rác,1000 vị trí,sha256,True,141,55.08
+random_1MB.bin,5. Hoán đổi,2 byte liền kề,crc32_zlib,True,17,53.12
+random_1MB.bin,5. Hoán đổi,2 byte liền kề,md5,True,61,47.66
+random_1MB.bin,5. Hoán đổi,2 byte liền kề,sha256,True,130,50.78
+random_1MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,crc32_zlib,True,17,53.12
+random_1MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,md5,True,60,46.88
+random_1MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,sha256,True,132,51.56
+random_10MB.bin,1. Lật 1 bit,đầu,crc32_zlib,True,15,46.88
+random_10MB.bin,1. Lật 1 bit,đầu,md5,True,56,43.75
+random_10MB.bin,1. Lật 1 bit,đầu,sha256,True,132,51.56
+random_10MB.bin,1. Lật 1 bit,giữa,crc32_zlib,True,15,46.88
+random_10MB.bin,1. Lật 1 bit,giữa,md5,True,72,56.25
+random_10MB.bin,1. Lật 1 bit,giữa,sha256,True,118,46.09
+random_10MB.bin,1. Lật 1 bit,cuối,crc32_zlib,True,14,43.75
+random_10MB.bin,1. Lật 1 bit,cuối,md5,True,70,54.69
+random_10MB.bin,1. Lật 1 bit,cuối,sha256,True,129,50.39
+random_10MB.bin,2. Sửa 1 byte,đầu,crc32_zlib,True,17,53.12
+random_10MB.bin,2. Sửa 1 byte,đầu,md5,True,66,51.56
+random_10MB.bin,2. Sửa 1 byte,đầu,sha256,True,127,49.61
+random_10MB.bin,2. Sửa 1 byte,giữa,crc32_zlib,True,17,53.12
+random_10MB.bin,2. Sửa 1 byte,giữa,md5,True,72,56.25
+random_10MB.bin,2. Sửa 1 byte,giữa,sha256,True,126,49.22
+random_10MB.bin,2. Sửa 1 byte,cuối,crc32_zlib,True,16,50.0
+random_10MB.bin,2. Sửa 1 byte,cuối,md5,True,62,48.44
+random_10MB.bin,2. Sửa 1 byte,cuối,sha256,True,129,50.39
+random_10MB.bin,3. Lỗi chùm,4 byte,crc32_zlib,True,17,53.12
+random_10MB.bin,3. Lỗi chùm,4 byte,md5,True,64,50.0
+random_10MB.bin,3. Lỗi chùm,4 byte,sha256,True,125,48.83
+random_10MB.bin,3. Lỗi chùm,32 byte,crc32_zlib,True,14,43.75
+random_10MB.bin,3. Lỗi chùm,32 byte,md5,True,55,42.97
+random_10MB.bin,3. Lỗi chùm,32 byte,sha256,True,127,49.61
+random_10MB.bin,3. Lỗi chùm,1024 byte,crc32_zlib,True,14,43.75
+random_10MB.bin,3. Lỗi chùm,1024 byte,md5,True,68,53.12
+random_10MB.bin,3. Lỗi chùm,1024 byte,sha256,True,127,49.61
+random_10MB.bin,4. Rải rác,10 vị trí,crc32_zlib,True,22,68.75
+random_10MB.bin,4. Rải rác,10 vị trí,md5,True,68,53.12
+random_10MB.bin,4. Rải rác,10 vị trí,sha256,True,133,51.95
+random_10MB.bin,4. Rải rác,100 vị trí,crc32_zlib,True,12,37.5
+random_10MB.bin,4. Rải rác,100 vị trí,md5,True,67,52.34
+random_10MB.bin,4. Rải rác,100 vị trí,sha256,True,130,50.78
+random_10MB.bin,4. Rải rác,1000 vị trí,crc32_zlib,True,18,56.25
+random_10MB.bin,4. Rải rác,1000 vị trí,md5,True,60,46.88
+random_10MB.bin,4. Rải rác,1000 vị trí,sha256,True,134,52.34
+random_10MB.bin,5. Hoán đổi,2 byte liền kề,crc32_zlib,True,17,53.12
+random_10MB.bin,5. Hoán đổi,2 byte liền kề,md5,True,64,50.0
+random_10MB.bin,5. Hoán đổi,2 byte liền kề,sha256,True,139,54.3
+random_10MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,crc32_zlib,True,14,43.75
+random_10MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,md5,True,58,45.31
+random_10MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,sha256,True,136,53.12
+random_50MB.bin,1. Lật 1 bit,đầu,crc32_zlib,True,18,56.25
+random_50MB.bin,1. Lật 1 bit,đầu,md5,True,56,43.75
+random_50MB.bin,1. Lật 1 bit,đầu,sha256,True,121,47.27
+random_50MB.bin,1. Lật 1 bit,giữa,crc32_zlib,True,9,28.12
+random_50MB.bin,1. Lật 1 bit,giữa,md5,True,53,41.41
+random_50MB.bin,1. Lật 1 bit,giữa,sha256,True,134,52.34
+random_50MB.bin,1. Lật 1 bit,cuối,crc32_zlib,True,14,43.75
+random_50MB.bin,1. Lật 1 bit,cuối,md5,True,65,50.78
+random_50MB.bin,1. Lật 1 bit,cuối,sha256,True,120,46.88
+random_50MB.bin,2. Sửa 1 byte,đầu,crc32_zlib,True,16,50.0
+random_50MB.bin,2. Sửa 1 byte,đầu,md5,True,61,47.66
+random_50MB.bin,2. Sửa 1 byte,đầu,sha256,True,133,51.95
+random_50MB.bin,2. Sửa 1 byte,giữa,crc32_zlib,True,21,65.62
+random_50MB.bin,2. Sửa 1 byte,giữa,md5,True,44,34.38
+random_50MB.bin,2. Sửa 1 byte,giữa,sha256,True,127,49.61
+random_50MB.bin,2. Sửa 1 byte,cuối,crc32_zlib,True,16,50.0
+random_50MB.bin,2. Sửa 1 byte,cuối,md5,True,58,45.31
+random_50MB.bin,2. Sửa 1 byte,cuối,sha256,True,128,50.0
+random_50MB.bin,3. Lỗi chùm,4 byte,crc32_zlib,True,19,59.38
+random_50MB.bin,3. Lỗi chùm,4 byte,md5,True,62,48.44
+random_50MB.bin,3. Lỗi chùm,4 byte,sha256,True,126,49.22
+random_50MB.bin,3. Lỗi chùm,32 byte,crc32_zlib,True,18,56.25
+random_50MB.bin,3. Lỗi chùm,32 byte,md5,True,73,57.03
+random_50MB.bin,3. Lỗi chùm,32 byte,sha256,True,110,42.97
+random_50MB.bin,3. Lỗi chùm,1024 byte,crc32_zlib,True,18,56.25
+random_50MB.bin,3. Lỗi chùm,1024 byte,md5,True,62,48.44
+random_50MB.bin,3. Lỗi chùm,1024 byte,sha256,True,123,48.05
+random_50MB.bin,4. Rải rác,10 vị trí,crc32_zlib,True,21,65.62
+random_50MB.bin,4. Rải rác,10 vị trí,md5,True,54,42.19
+random_50MB.bin,4. Rải rác,10 vị trí,sha256,True,126,49.22
+random_50MB.bin,4. Rải rác,100 vị trí,crc32_zlib,True,19,59.38
+random_50MB.bin,4. Rải rác,100 vị trí,md5,True,51,39.84
+random_50MB.bin,4. Rải rác,100 vị trí,sha256,True,124,48.44
+random_50MB.bin,4. Rải rác,1000 vị trí,crc32_zlib,True,16,50.0
+random_50MB.bin,4. Rải rác,1000 vị trí,md5,True,61,47.66
+random_50MB.bin,4. Rải rác,1000 vị trí,sha256,True,130,50.78
+random_50MB.bin,5. Hoán đổi,2 byte liền kề,crc32_zlib,True,17,53.12
+random_50MB.bin,5. Hoán đổi,2 byte liền kề,md5,True,70,54.69
+random_50MB.bin,5. Hoán đổi,2 byte liền kề,sha256,True,119,46.48
+random_50MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,crc32_zlib,True,15,46.88
+random_50MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,md5,True,59,46.09
+random_50MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,sha256,True,129,50.39
+random_100MB.bin,1. Lật 1 bit,đầu,crc32_zlib,True,18,56.25
+random_100MB.bin,1. Lật 1 bit,đầu,md5,True,65,50.78
+random_100MB.bin,1. Lật 1 bit,đầu,sha256,True,137,53.52
+random_100MB.bin,1. Lật 1 bit,giữa,crc32_zlib,True,18,56.25
+random_100MB.bin,1. Lật 1 bit,giữa,md5,True,54,42.19
+random_100MB.bin,1. Lật 1 bit,giữa,sha256,True,134,52.34
+random_100MB.bin,1. Lật 1 bit,cuối,crc32_zlib,True,14,43.75
+random_100MB.bin,1. Lật 1 bit,cuối,md5,True,75,58.59
+random_100MB.bin,1. Lật 1 bit,cuối,sha256,True,124,48.44
+random_100MB.bin,2. Sửa 1 byte,đầu,crc32_zlib,True,15,46.88
+random_100MB.bin,2. Sửa 1 byte,đầu,md5,True,71,55.47
+random_100MB.bin,2. Sửa 1 byte,đầu,sha256,True,121,47.27
+random_100MB.bin,2. Sửa 1 byte,giữa,crc32_zlib,True,16,50.0
+random_100MB.bin,2. Sửa 1 byte,giữa,md5,True,60,46.88
+random_100MB.bin,2. Sửa 1 byte,giữa,sha256,True,128,50.0
+random_100MB.bin,2. Sửa 1 byte,cuối,crc32_zlib,True,16,50.0
+random_100MB.bin,2. Sửa 1 byte,cuối,md5,True,61,47.66
+random_100MB.bin,2. Sửa 1 byte,cuối,sha256,True,138,53.91
+random_100MB.bin,3. Lỗi chùm,4 byte,crc32_zlib,True,13,40.62
+random_100MB.bin,3. Lỗi chùm,4 byte,md5,True,70,54.69
+random_100MB.bin,3. Lỗi chùm,4 byte,sha256,True,132,51.56
+random_100MB.bin,3. Lỗi chùm,32 byte,crc32_zlib,True,16,50.0
+random_100MB.bin,3. Lỗi chùm,32 byte,md5,True,67,52.34
+random_100MB.bin,3. Lỗi chùm,32 byte,sha256,True,132,51.56
+random_100MB.bin,3. Lỗi chùm,1024 byte,crc32_zlib,True,17,53.12
+random_100MB.bin,3. Lỗi chùm,1024 byte,md5,True,72,56.25
+random_100MB.bin,3. Lỗi chùm,1024 byte,sha256,True,103,40.23
+random_100MB.bin,4. Rải rác,10 vị trí,crc32_zlib,True,12,37.5
+random_100MB.bin,4. Rải rác,10 vị trí,md5,True,69,53.91
+random_100MB.bin,4. Rải rác,10 vị trí,sha256,True,137,53.52
+random_100MB.bin,4. Rải rác,100 vị trí,crc32_zlib,True,16,50.0
+random_100MB.bin,4. Rải rác,100 vị trí,md5,True,64,50.0
+random_100MB.bin,4. Rải rác,100 vị trí,sha256,True,116,45.31
+random_100MB.bin,4. Rải rác,1000 vị trí,crc32_zlib,True,17,53.12
+random_100MB.bin,4. Rải rác,1000 vị trí,md5,True,57,44.53
+random_100MB.bin,4. Rải rác,1000 vị trí,sha256,True,129,50.39
+random_100MB.bin,5. Hoán đổi,2 byte liền kề,crc32_zlib,True,16,50.0
+random_100MB.bin,5. Hoán đổi,2 byte liền kề,md5,True,61,47.66
+random_100MB.bin,5. Hoán đổi,2 byte liền kề,sha256,True,130,50.78
+random_100MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,crc32_zlib,True,19,59.38
+random_100MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,md5,True,53,41.41
+random_100MB.bin,5. Hoán đổi,2 khối 4 KiB đầu-cuối,sha256,True,135,52.73
