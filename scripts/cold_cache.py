@@ -28,8 +28,9 @@ def timed(method, path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--rounds", type=int, default=5)
+    ap.add_argument("--warm_repeats", type=int, default=5)
     ap.add_argument("--files", nargs="+", default=DEFAULT_FILES)
-    ap.add_argument("--out", default="results/cold_cache.csv")
+    ap.add_argument("--out", default="results/cold_cache_v2.csv")
     args = ap.parse_args()
 
     subprocess.run(["sudo", "-v"], check=True)
@@ -43,13 +44,15 @@ def main():
                 for m in METHODS:
                     drop_cache()
                     cold = timed(m, path)
-                    warm = timed(m, path)
-                    for state, t in (("cold", cold), ("warm", warm)):
+                    timed(m, path)
+                    warms = [timed(m, path) for _ in range(args.warm_repeats)]
+                    warm = sum(warms) / len(warms)
+                    for state, t in [("cold", cold)] + [("warm", t) for t in warms]:
                         w.writerow([m, os.path.basename(path), size, r, state,
                                     f"{t:.9f}", f"{size / MIB / t:.2f}"])
                     print(f"vong {r} {os.path.basename(path):<18} {m:<11} "
-                          f"cold {cold * 1000:9.2f} ms | warm {warm * 1000:9.2f} ms "
-                          f"| x{cold / warm:5.1f}")
+                          f"cold {cold * 1000:9.2f} ms | warm TB {warm * 1000:9.3f} ms "
+                          f"| x{cold / warm:6.1f}")
                     f.flush()
     print(f"\nDa ghi {args.out}")
 

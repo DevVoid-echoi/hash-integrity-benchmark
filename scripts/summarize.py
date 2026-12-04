@@ -1,3 +1,4 @@
+import argparse
 import os
 
 import pandas as pd
@@ -15,7 +16,11 @@ def show(title, df, fmt):
     print(df.to_string(float_format=fmt))
 
 def main():
-    df = pd.read_csv("results/benchmark.csv")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--bench", default="results/benchmark.csv")
+    ap.add_argument("--cold", default="results/cold_cache.csv")
+    args = ap.parse_args()
+    df = pd.read_csv(args.bench)
     g = df.groupby(["method", "file"])
     s = g["seconds"].agg(n="count", mean_s="mean", std_s="std", median_s="median",
                          min_s="min", max_s="max").reset_index()
@@ -48,12 +53,12 @@ def main():
         share = (t.loc["read_only"] / t.drop(index="read_only") * 100)
         show("Thoi gian doc file chiem bao nhieu % tong thoi gian", share, "{:.1f}".format)
 
-    if os.path.exists("results/cold_cache.csv"):
-        c = pd.read_csv("results/cold_cache.csv")
+    if os.path.exists(args.cold):
+        c = pd.read_csv(args.cold)
         cs = (c.groupby(["method", "file", "state"])["seconds"].mean()
               .unstack("state").reset_index())
         cs["cold_over_warm"] = cs["cold"] / cs["warm"]
-        cs.to_csv("results/summary_cold.csv", index=False)
+        cs.to_csv(args.cold.replace(".csv", "_summary.csv"), index=False)
         p = cs.pivot(index="method", columns="file", values="cold_over_warm")
         p = p[[f for f in SIZES if f in p.columns]]
         p.columns = [label(x) for x in p.columns]
