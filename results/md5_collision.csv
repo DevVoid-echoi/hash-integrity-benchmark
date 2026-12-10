@@ -1,0 +1,3 @@
+case,size_bytes,bytes_diff,crc32_zlib_same,md5_same,sha256_same
+Cap khoi 128 byte,128,6,False,True,False
+Noi them cung duoi 1 MB,1048704,6,False,True,False
