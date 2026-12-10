@@ -1,0 +1,6 @@
+case,size_bytes,bytes_changed,forge_ms,crc32_zlib_same,md5_same,sha256_same
+van ban,55,,0.206,True,False,False
+random_1MB.bin,1048576,68,1.594,True,False,False
+random_10MB.bin,10485760,67,13.152,True,False,False
+random_50MB.bin,52428800,68,45.511,True,False,False
+random_100MB.bin,104857600,68,130.22,True,False,False
