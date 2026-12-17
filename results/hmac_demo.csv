@@ -1,0 +1,10 @@
+method,case,accepted,should_accept,correct
+SHA-256,File gốc + SHA-256 gốc,True,True,True
+SHA-256,File giả + SHA-256 gốc (chỉ thay file),False,False,True
+SHA-256,File giả + SHA-256 giả (thay cả 2),True,False,False
+HMAC-SHA256,"File gốc + thẻ gốc, khoá đúng",True,True,True
+HMAC-SHA256,File giả + thẻ gốc,False,False,True
+HMAC-SHA256,File giả + thẻ tạo bằng khoá đoán,False,False,True
+HMAC-SHA256,File giả + SHA-256 của file giả làm thẻ,False,False,True
+HMAC-SHA256,"File gốc + thẻ gốc, người xác minh không có đúng khoá",False,False,True
+# sha256_ms=2.957,hmac_ms=2.981,size=10485760
